@@ -53,7 +53,7 @@ func MostOftenIDs(counts map[int]int) []int {
 }
 
 func main() {
-	fmt.Println("Start calculating day 1 answer...")
+	fmt.Println("Start calculating day 1, part 1 answer...")
 
 	nums := ReadInput("input.txt")
 	fmt.Println("ID;")
