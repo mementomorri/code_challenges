@@ -35,5 +35,5 @@ def union_set(s1, s2):
 if __name__ == "__main__":
     print(is_element_of_set(1, [2, 1, 3]))
     print(adjoin_set(4, [2, 1, 3]))
-    print(intersection_set([1, 2, 3], [2, 2, 2]))
+    print(intersection_set([1, 2, 3], [4, 2, 5]))
     print(union_set([1, 2, 3, 4], [2, 3, 4, 5]))
